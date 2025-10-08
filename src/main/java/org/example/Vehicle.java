@@ -21,4 +21,5 @@ public class Vehicle {
         System.out.println("Меняем покрышку");
     }
 
+
 }

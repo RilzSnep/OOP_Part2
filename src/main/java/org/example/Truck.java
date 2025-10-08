@@ -13,3 +13,4 @@ public class Truck extends Vehicle{
         System.out.println("Проверяем прицеп");
     }
 }
+
