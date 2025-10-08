@@ -9,4 +9,3 @@ public class Car extends Vehicle{
         System.out.println("проверяем двигатель");
     }
 }
-
