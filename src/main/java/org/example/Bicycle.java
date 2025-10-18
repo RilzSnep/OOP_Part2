@@ -1,6 +1,6 @@
 package org.example;
 
-public class Bicycle extends AbstractVehicle {
+public class Bicycle extends AbstractVehicle implements Checkable {
 
     public Bicycle(String modelName, int wheelsCount) {
         super(modelName, wheelsCount);
@@ -8,7 +8,7 @@ public class Bicycle extends AbstractVehicle {
 
     @Override
     public void check() {
-        // Для велосипеда проверяем только покрышки
+        System.out.println("Обслуживаем " + getModelName());
         for (int i = 0; i < getWheelsCount(); i++) {
             updateTyre();
         }

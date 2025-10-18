@@ -1,6 +1,6 @@
 package org.example;
 
-public abstract class AbstractVehicle implements Vehicle, Checkable {
+public abstract class AbstractVehicle implements Vehicle {
     private String modelName;
     private int wheelsCount;
 
@@ -9,7 +9,6 @@ public abstract class AbstractVehicle implements Vehicle, Checkable {
         this.wheelsCount = wheelsCount;
     }
 
-    @Override
     public void updateTyre() {
         System.out.println("Меняем покрышку");
     }
